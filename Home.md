@@ -14,7 +14,7 @@ cd /tmp/converted
 # pip3 install mercurial
 /tmp/fast-export/hg-fast-export.sh -r /tmp/hg-repo
 
-git remote add origin git@github.com:j3soon/OrthancMirror.git
+git remote add origin git@github.com:j3soon/orthanc.git
 git push origin --all
 git push origin --tags
 
