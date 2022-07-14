@@ -22,3 +22,5 @@ rm -rf /tmp/fast-export
 rm -rf /tmp/hg-repo
 rm -rf /tmp/converted
 ```
+
+Make sure to disable Travis CI before pushing.
